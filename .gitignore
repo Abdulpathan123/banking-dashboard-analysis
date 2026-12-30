@@ -1,0 +1,21 @@
+# Temporary files
+*.tmp
+*.log
+
+# Power BI temporary and backup files
+*.bak
+*.pbit
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# macOS system files
+.DS_Store
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# VS Code local settings
+.vscode/
